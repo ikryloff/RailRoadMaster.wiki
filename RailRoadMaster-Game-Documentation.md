@@ -1,7 +1,7 @@
 # RailRoadMaster Game Documentation
 ## Classes:
 
-### RollingStock
+### [RollingStock](https://github.com/ikryloff/RailRoadMaster/wiki/RollingStock)
 ### Engine
 
 ### RollingStock
