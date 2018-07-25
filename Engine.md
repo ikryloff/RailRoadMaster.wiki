@@ -10,6 +10,7 @@ Class, manage the work of single engine of any attached gameObject.
 Rigibody of attached game object, which will be a locomotive.
 
 **bool brakes**
+
 Property of engine, that describe if brakes are on. Default = true.
 
 
