@@ -11,8 +11,11 @@ Rigibody of attached game object, which will be a locomotive.
 
 **bool brakes**
 
-Property of engine, that describe if brakes are on. Default = true.
+Property of engine, that describe if brakes are on. 
 
+**int controllerPosition**
+
+Throttle position of engine
 
 ## Methods
 
